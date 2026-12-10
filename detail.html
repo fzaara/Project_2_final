@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="css/style.css"/>
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+
+    <script type="module" src="js/data.js"></script>
+    <script type="module" src="js/main.js"></script>
+
+</head>
+
+<body>
+<body>
+    <header class="site-header">
+    <img src="assets/Logo.png" alt="logo">
+
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="detail.html">Case Study</a>
+        <a href="contact.html">Contact</a>
+
+        <button type="button" id="themeBtn" class="btn btn-outline-secondary">
+            Light Mode
+        </button>
+
+    </nav>
+</header>
+
+    <div class="container mt-5">
+    <h1>Building a Strong Website Presence</h1>
+            <p class="lead-text">Developing a cohesive social media identity & website through creative
+                content, engaging visuals, and strategic design to help brands
+                connect with their audience and grow their digital presence.</p>
+    </div>
+
+<!-- ===== MAIN (md:col-8) + SIDEBAR (md:col-4) ===== -->
+<div class="container mt-4">
+    <div class="row g-4">
+
+        <!-- Main content -->
+        <div class="col-12 md:col-8">
+
+            <section class="mb-5">
+                <h2>Overview</h2>
+                <p>Developing a cohesive social media identity & website through creative
+                content, engaging visuals, and strategic design to help brands
+                connect with their audience and grow their digital presence</p>
+            </section>
+
+            <section class="mb-5">
+                <img src="assets/03-web-lumen-dental.png" class="d-block w-100 rounded-5" alt="Project about web design for a dental company">
+                <p class="detail-caption"></p>
+            </section>
+
+            <section class="mb-5">
+                <h2>Frequently Asked Questions (FAQ)</h2>
+                <div class="accordion">
+                    <details class="accordion-item" name="faq">
+                        <summary class="accordion-header">
+                            What is the starting cost?
+                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                        </summary>
+                        <div class="accordion-body">
+                            <p>The starting cost is mainly on how big the project is, starting from $150.</p>
+                        </div>
+                    </details>
+                    <details class="accordion-item" name="faq">
+                        <summary class="accordion-header">
+                            How flexible is the team reegarding ideas collaboroation
+                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                        </summary>
+                        <div class="accordion-body">
+                            <p>The team is very flexible and open to collaboration. We encourage clients to share their ideas and vision, and we work together to bring them to life.</p>
+                        </div>
+                    </details>
+                    <details class="accordion-item" name="faq">
+                        <summary class="accordion-header">
+                            Is refund available if the project is not completed?
+                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                        </summary>
+                        <div class="accordion-body">
+                            <p>If the project is not completed, we offer a full refund.</p>
+                        </div>
+                    </details>
+                </div>
+            </section>
+
+            <section class="mb-5">
+            <h2>What you will need?</h2>
+            <ul class="key-points">
+                <li><strong>Your brand basics:</strong> Logo, colours and fonts, if you already have them.</li>
+                <li><strong>Your content:</strong> Photos, text and product details you want to feature.</li>
+                <li><strong>Your goals:</strong> Who you want to reach and what you want them to do.</li>
+            </ul>
+        </section>
+
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="col-12 md:col-4">
+            <div class="detail-sidebar">
+
+                <section class="card" style="max-width: 100%;">
+                    <div class="card-body">
+                        <h4 class="card-title project-title">Project Details</h4>
+                        <dl class="meta-list">
+                           <div><dt>Timeline</dt><dd>3 to 4 weeks</dd></div>
+                            <div><dt>Services</dt><dd>Web and social media design</dd></div>
+                            <div><dt>Revisions</dt><dd>2 rounds</dd></div>
+                            <div><dt>Availability</dt><dd>Year-round</dd></div>
+                            <div><dt>Price</dt><dd>Starting from $150</dd></div>
+                        </dl>
+
+
+                        <dialog class="dialog" id="bookDialog">
+                            <div class="dialog-header">
+                                <h1 class="dialog-title">Book Tour</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+                            </div>
+                            <div class="dialog-body">
+                                <p>Booking form goes here.</p>
+                            </div>
+                            <div class="dialog-footer">
+                                <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Book</button>
+                            </div>
+                        </dialog>
+                    </div>
+                </section>
+
+                <br></br>
+
+                <section class="card" style="max-width: 100%;">
+                    <div class="card-body">
+                        <h4 class="card-title">At a glance</h4>
+                        <!-- Custom CSS Grid block (styles in css/detail.css) -->
+
+                        <div class="stat-grid">
+                             <div class="stat stat-hero"><b>9</b> Featured projects</div>
+                            <div class="stat stat-wide"><b>$150</b> Starting price</div>
+                            <div class="stat"><b>2</b> Revisions</div>
+                            <div class="stat"><b>4</b> Max weeks</div>
+                            <div class="stat stat-wide"><b>Web + Social</b> Design focus</div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </aside>
+
+    </div>
+</div>
+        </div>
+
+
+    <!-- Open/Closed Status, closed on weekdays before 9am and from 5pm onward all day Saturday and Sunday -->
+
+    
+
+    <p id="openStatus" class="text-center" style="color: #aaa0d5;">Status test</p>
+
+        <script>
+        {
+        const now = new Date();
+        const day = now.getDay();
+        const hour = now.getHours();
+        const open = day >= 1 && day <= 5 && hour >= 9 && hour < 17;
+        document.getElementById("openStatus").textContent = open ? "Open now" : "Closed";
+        }
+        </script>
+
+    
+    <footer class="site-footer">
+        <p>© 2026 ZF Studio</p>
+        <nav class="end-links">
+            <a href="">Social Links</a>
+            <a href="">GitHub</a>
+            <a href="">Email</a>
+        </nav>
+    </footer>
+
+
+</body>
+</html>
