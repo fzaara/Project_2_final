@@ -1,1 +1,255 @@
+:root {
+    /* My design variables */
+    --navy: #292A3D;
+    --purple: #aaa0d5;
+    --lavender: #e8e5f2;
+    --space: 10px;
+    --radius: 8px;
+
+    /* Bootstrap primary colour override */
+    --bs-primary-base: var(--purple);
+    --bs-primary-bg: var(--purple);
+    --bs-primary-border: var(--purple);
+    --bs-primary-contrast: var(--navy);
+}
+
+.site-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color:#292A3D;
+    padding: 5px;
+}
+
+.site-header img{
+    margin: 5px;
+    width: 200px;
+}
+
+.save-btn {
+    background-color: #aaa0d5 !important;
+    border-color: #aaa0d5 !important;
+    color: #292A3D !important;
+}
+
+.main-nav {
+    display: flex;
+    flex-direction: row; /* Nav items sit in a line */
+    list-style-type: none;
+    gap: 30px; /*gaps between nav items */
+    padding: 10px;
+}
+
+.main-nav a, .main-nav button, .main-nav p {
+    color:#e8e5f2;
+    font-size: 19x;
+    padding: 5px;
+    text-decoration: solid;
+    font-family: inherit;
+    text-decoration:underline;
+}
+
+/*Theme toggle button to keep the background color of the page white when light mode is selected and dark when dark mode is selected*/
+[data-bs-theme="light"] body {
+    background-color: white;
+}
+
+[data-bs-theme="dark"] body {
+    background-color: #292A3D;
+} 
+
+#themeBtn {
+    color: white;
+}
+
+.is-saved {
+  outline: 3px solid var(--bs-primary-border);
+}
+
+
+
+#carouselExample .carousel-item img {  /* I used this to set the height of the carousel images to 350px and make them cover the entire area */
+    height: 350px;
+    object-fit: cover;
+}
+
+#carouselExample {
+    width: 75%;
+    margin: 0 auto;
+}
+
+
+.card{
+    display: flex;
+    flex-direction: column;
+    padding: var(--space);
+    background-color:#292A3D;
+    border-radius: var(--radius);
+
+}
+
+.card p{
+    color: #ffffff;
+    font-weight:bold;
+    text-align: center;
+}
+
+
+.card p{
+    text-align: none;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: left;
+    padding: 5px;
+}
+
+.btn-subtle theme-secondary {
+    display: flex;
+    flex-direction: row; /* Nav items sit in a line */
+    list-style-type: none;
+    gap: 30px; /*gaps between nav items */
+    padding: 10px;
+}
+
+/*Detail page*/
+
+.lead-text {
+    padding: 7px;
+    margin: 15px;
+    color: #292A3D;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.stat stat-hero {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    background-color: #e8e5f2;
+    color: #292A3D !important;
+}
+
+.meta-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space);
+}
+
+
+/*color changes for light and dark mode for the project title and card title*/
+
+[data-bs-theme="light"] .project-title, .card-title{ color: #e8e5f2 !important; }
+[data-bs-theme="dark"] .project-title, .card-title { color: #e8e5f2 !important; }
+
+[data-bs-theme="light"] .meta-list, .stat-grid { color: white !important; }
+[data-bs-theme="dark"] .meta-list, .stat-grid, .lead-text { color: white !important; }
+
+[data-bs-theme="light"] .lead-text { color: black !important; }
+.project-gallery2 img{
+    padding: 20px;
+    width: 500px;
+}
+
+.card-title{
+    font-size: x-large;
+    margin: 0px;
+    color: #e8e5f2;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-style: italic; 
+}
+
+
+
+h1, h2{
+    font-style: italic;
+    font-size:40px ;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 400;
+
+}
+
+
+.p {
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px;
+}
+
+/*contact page */
+
+.form-label{
+    padding: 10px;
+    margin: 10px;
+    font-size: 19px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-decoration: underline;
+  
+}
+
+button[type="submit"].theme-primary {
+    background-color: #aaa0d5 !important;
+    border-color: #aaa0d5 !important;
+    color: #292A3D !important;
+}
+
+
+/*footer for both pages*/
+
+.site-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color:#292A3D;
+    text-align: center;
+}
+
+.site-footer p{
+    padding:10px;
+    color:#e8e5f2;
+}
+
+.end-links {
+    display: flex;
+    flex-direction: row; /* Nav items sit in a line */
+    list-style-type: none;
+    gap: var(--space); /*gaps between nav items */
+    padding: 10px;
+}
+
+.end-links a{
+    color: #e8e5f2;
+    font-size: 19px;
+    text-decoration: none;
+}
+
+
+
+/*when changing for mobile*/
+
+@media (max-width:768px) {
+    .site-header {
+        flex-direction: column;
+    }
+
+    .main-nav {
+        flex-direction: column;
+        text-align: center;
+        margin: 10px;
+    }
+
+    
+    .cards-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        flex-direction: column;
+    }
+
+    .end-links {
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+}
 
