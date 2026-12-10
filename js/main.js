@@ -87,12 +87,3 @@ if (message && messageCount) {
     updateCount();
 }
 
-
-const openStatus = document.getElementById("openStatus");
-if (openStatus) {
-  const now = new Date();
-  const day = now.getDay();
-  const hour = now.getHours();
-  const open = day >= 1 && day <= 5 && hour >= 9 && hour < 17;
-  openStatus.textContent = open ? "Open now" : "Closed";
-}
