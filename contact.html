@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="css/style.css"/>
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+
+</head>
+<body>
+    <header class="site-header">
+    <img src="assets/Logo.png" alt="logo">
+
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="detail.html">Case Study</a>
+        <a href="contact.html">Contact</a>
+
+         <button type="button" id="themeBtn" class="btn btn-outline-secondary">
+            Light Mode
+        </button>
+
+    </nav>
+</header>
+
+ <main class="container">
+
+    <form id="contactForm" style="max-width: 700px" novalidate>
+        <div class="form-field mb-3">
+          <label for="firstName" class="form-label">First Name</label>
+          <input type="text" class="form-control" id="firstName" required aria-describedby="firstNameFeedback">
+          <div id="firstNameFeedback" class="invalid-feedback"></div>
+        </div>
+         <div class="form-field mb-3">
+          <label for="lastName" class="form-label">Last Name</label>
+          <input type="text" class="form-control" id="lastName" required aria-describedby="lastNameFeedback">
+          <div id="lastNameFeedback" class="invalid-feedback"></div>
+        </div>
+        <div class="form-field mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" required aria-describedby="emailFeedback">
+          <div id="emailFeedback" class="invalid-feedback"></div>
+        </div>
+        <div class="form-field mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea class="form-control" id="message" rows="4" required minlength="10" maxlength="500" aria-describedby="messageFeedback messageCount"></textarea>
+          <div id="messageCount" style="text-align: right; font-size: 0.9rem;" aria-live="polite">0 / 500</div>
+          <div id="messageFeedback" class="invalid-feedback"></div>
+        </div>
+        <div class="form-field mb-3">
+          <input type="checkbox" id="consent" class="check" required aria-describedby="consentFeedback">
+          <label for="consent">I agree to be contacted</label>
+          <div id="consentFeedback" class="invalid-feedback"></div>
+        </div>
+        <br></br>
+      <button type="submit" class="btn-solid theme-primary">Send</button>
+    </form>
+
+    <!-- JavaScript shows the confirmation message here -->
+    <div id="confirmBox" class="d-none mt-4" role="status"></div>
+
+  </main>
+
+  <br></br>
+    <br></br>
+      <br></br>
+        <br></br>
+ <footer class="site-footer">
+        <p>© 2026 ZF Studio</p>
+        <nav class="end-links">
+            <a href="">Social Links</a>
+            <a href="">GitHub</a>
+            <a href="">Email</a>
+        </nav>
+    </footer>
+
+<!--Used this from AI since I was not sure how to do character counter-->
+<script>
+      (function () {
+        var box = document.getElementById("message");
+        var counter = document.getElementById("messageCount");
+        if (!box || !counter) return;
+
+        function update() {
+          counter.textContent = box.value.length + " / " + box.maxLength;
+          counter.style.color = box.value.length >= box.maxLength ? "red" : "";
+        }
+
+        box.addEventListener("input", update);
+        update();
+      })();
+    </script>
+
+
+    </body>
+</html>
